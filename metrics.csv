@@ -1,0 +1,4 @@
+step,loss,effective_batch_size,world_size,accum_steps
+1,0.702311,32,1,4
+2,0.683902,32,1,4
+3,0.661155,32,1,4
